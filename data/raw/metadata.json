@@ -1,0 +1,185 @@
+{
+  "retrieved_at_utc": "2026-12-16T19:12:44Z",
+  "start_day": "2025-12-16",
+  "end_day": "2026-12-16",
+  "prices": {
+    "provider": "Hellenic Energy Exchange (HEnEx)",
+    "provider_url": "https://www.enexgroup.gr",
+    "market": "Greek Day-Ahead Market (EL-DAM)",
+    "series": "Market clearing price (MCP)",
+    "bidding_zone": "Mainland Greece",
+    "timezone": "Europe/Athens",
+    "published_clock": "Europe/Berlin",
+    "resolution": "15 min",
+    "unit": "EUR/MWh",
+    "url_template": "https://www.enexgroup.gr/documents/20126/200106/{day}_EL-DAM_Results_EN_v{version}.xlsx",
+    "terms_url": "https://www.enexgroup.gr/terms-of-use",
+    "n_rows": 33596,
+    "n_null": 0,
+    "available_from": "2026-01-01T01:00:00+02:00",
+    "available_until": "2026-12-16T23:45:00+02:00"
+  },
+  "fundamentals": {
+    "provider": "Fraunhofer Institute for Solar Energy Systems ISE, Energy-Charts",
+    "provider_url": "https://www.energy-charts.info",
+    "api": "https://api.energy-charts.info",
+    "retrieved_at_utc": "2026-12-16T17:42:02Z",
+    "requests": [
+      {
+        "name": "public_power",
+        "url": "https://api.energy-charts.info/v2/public_power?country=gr&start=2025-12-16&end=2026-12-16",
+        "endpoint": "public_power",
+        "country": "gr",
+        "bidding_zone": null,
+        "timezone": "Europe/Athens",
+        "resolution": "PT1H",
+        "interval_minutes": 60,
+        "unit": "MW",
+        "license": "CC BY 4.0 (creativecommons.org/licenses/by/4.0), attribution: energy-charts.info",
+        "available_from": "2025-12-16T00:00:00+02:00",
+        "available_until": "2026-12-16T17:00:00+02:00",
+        "generated_at": "2026-12-16T19:41:53+02:00",
+        "n_rows": 8778,
+        "series": [
+          {
+            "id": "cross_border_electricity_trading",
+            "name": "Cross border electricity trading"
+          },
+          {
+            "id": "fossil_brown_coal_lignite",
+            "name": "Fossil brown coal / lignite"
+          },
+          {
+            "id": "fossil_gas",
+            "name": "Fossil gas"
+          },
+          {
+            "id": "hydro_water_reservoir",
+            "name": "Hydro water reservoir"
+          },
+          {
+            "id": "hydro_pumped_storage",
+            "name": "Hydro pumped storage"
+          },
+          {
+            "id": "wind_onshore",
+            "name": "Wind onshore"
+          },
+          {
+            "id": "solar",
+            "name": "Solar"
+          },
+          {
+            "id": "load",
+            "name": "Load"
+          },
+          {
+            "id": "residual_load",
+            "name": "Residual load"
+          },
+          {
+            "id": "renewable_share_of_load",
+            "name": "Renewable share of load",
+            "unit": "%"
+          },
+          {
+            "id": "renewable_share_of_generation",
+            "name": "Renewable share of generation",
+            "unit": "%"
+          },
+          {
+            "id": "hydro_pumped_storage_consumption",
+            "name": "Hydro pumped storage consumption"
+          },
+          {
+            "id": "battery_consumption",
+            "name": "Battery Consumption"
+          },
+          {
+            "id": "battery",
+            "name": "Battery"
+          }
+        ],
+        "attributes": {}
+      },
+      {
+        "name": "forecast_load",
+        "url": "https://api.energy-charts.info/v2/public_power_forecast?country=gr&production_type=load&forecast_type=day-ahead&start=2025-12-16&end=2026-12-16",
+        "endpoint": "public_power_forecast",
+        "country": "gr",
+        "bidding_zone": null,
+        "timezone": "Europe/Athens",
+        "resolution": "PT1H",
+        "interval_minutes": 60,
+        "unit": "MW",
+        "license": "CC BY 4.0 (creativecommons.org/licenses/by/4.0), attribution: energy-charts.info",
+        "available_from": "2025-12-16T00:00:00+02:00",
+        "available_until": "2026-12-16T23:00:00+02:00",
+        "generated_at": "2026-12-16T19:41:55+02:00",
+        "n_rows": 8784,
+        "series": [
+          {
+            "id": "load",
+            "name": "Load forecast (day-ahead)"
+          }
+        ],
+        "attributes": {
+          "production_type": "load",
+          "forecast_type": "day-ahead"
+        }
+      },
+      {
+        "name": "forecast_solar",
+        "url": "https://api.energy-charts.info/v2/public_power_forecast?country=gr&production_type=solar&forecast_type=day-ahead&start=2025-12-16&end=2026-12-16",
+        "endpoint": "public_power_forecast",
+        "country": "gr",
+        "bidding_zone": null,
+        "timezone": "Europe/Athens",
+        "resolution": "PT1H",
+        "interval_minutes": 60,
+        "unit": "MW",
+        "license": "CC BY 4.0 (creativecommons.org/licenses/by/4.0), attribution: energy-charts.info",
+        "available_from": "2025-12-16T00:00:00+02:00",
+        "available_until": "2026-12-16T23:00:00+02:00",
+        "generated_at": "2026-12-16T19:41:57+02:00",
+        "n_rows": 8784,
+        "series": [
+          {
+            "id": "solar",
+            "name": "Solar forecast (day-ahead)"
+          }
+        ],
+        "attributes": {
+          "production_type": "solar",
+          "forecast_type": "day-ahead"
+        }
+      },
+      {
+        "name": "forecast_wind_onshore",
+        "url": "https://api.energy-charts.info/v2/public_power_forecast?country=gr&production_type=wind_onshore&forecast_type=day-ahead&start=2025-12-16&end=2026-12-16",
+        "endpoint": "public_power_forecast",
+        "country": "gr",
+        "bidding_zone": null,
+        "timezone": "Europe/Athens",
+        "resolution": "PT1H",
+        "interval_minutes": 60,
+        "unit": "MW",
+        "license": "CC BY 4.0 (creativecommons.org/licenses/by/4.0), attribution: energy-charts.info",
+        "available_from": "2025-12-16T00:00:00+02:00",
+        "available_until": "2026-12-16T23:00:00+02:00",
+        "generated_at": "2026-12-16T19:42:01+02:00",
+        "n_rows": 8784,
+        "series": [
+          {
+            "id": "wind_onshore",
+            "name": "Wind onshore forecast (day-ahead)"
+          }
+        ],
+        "attributes": {
+          "production_type": "wind_onshore",
+          "forecast_type": "day-ahead"
+        }
+      }
+    ]
+  }
+}
